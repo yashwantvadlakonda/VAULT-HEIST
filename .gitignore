@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.env*
+*.pem
+*.key
+secrets.*
+credentials.*
+.DS_Store
